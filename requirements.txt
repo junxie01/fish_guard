@@ -1,0 +1,12 @@
+# Core runtime dependencies
+opencv-python>=4.9
+numpy>=1.24
+pillow>=10.0
+
+# Audio monitoring. PyAudio also needs PortAudio installed on macOS/Linux.
+PyAudio>=0.2.14
+
+# Offline audio analysis and sample-detector tests under audio_samples/
+soundfile>=0.12
+scipy>=1.10
+matplotlib>=3.7
